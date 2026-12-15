@@ -18,7 +18,7 @@
 
 ## 2. Hợp đồng giữa các phần (CP1)
 
-- Ma trận bản v0 (`results/cp1_contracts.json` → `baseline`): ranh giới còn trượt = _(điền)_
+- Ma trận bản v0 (`python -X utf8 run.py contracts`): ranh giới còn trượt = `giong_noi`, `anh_phieu`, `tri_thuc`, `tri_nho`, `hanh_dong` (cả 5)
 - Ca hợp đồng làm nhóm bất ngờ nhất, và mã vi phạm: _(điền)_
 - Ma trận bản cuối: `all_pass` = _(điền)_
 
