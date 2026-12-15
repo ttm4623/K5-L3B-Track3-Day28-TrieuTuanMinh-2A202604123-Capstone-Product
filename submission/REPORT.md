@@ -54,11 +54,12 @@
 | B1 | `product/voice.py` | SENSE | chưa commit | 8 |
 | B4 | `product/act.py` | ACT | chưa commit | 3 |
 | B3 | `product/knowledge.py` | KNOW | chưa commit | 2 |
+| B2 | `product/decide.py` | DECIDE | chưa commit | 3 |
 
-- Sau B3, lỗi theo nhãn: SENSE 0, CONTRACT 3, KNOW 6, DECIDE 14, ACT 0; `first_fix` kế tiếp = DECIDE.
-- Bảng 2×2 cộng dồn (`results/cp4_compare.json`): fixed = 13, broken = 0, McNemar p = 0.000244140625
+- Sau B2, lỗi theo nhãn: SENSE 0, CONTRACT 3, KNOW 6, DECIDE 5, ACT 0; `first_fix` kế tiếp = CONTRACT.
+- Bảng 2×2 cộng dồn (`results/cp4_compare.json`): fixed = 16, broken = 0, McNemar p = 0.000030517578125
 - Ca bị thoái lui (nếu có) và lý do: không có.
-- Lỗi DECIDE còn lại sau B3: 14 lượt; xử lý ở B2 (bắt buộc chờ duyệt trên ngưỡng).
+- Lỗi DECIDE còn lại sau B2: 5 lượt; cần đọc trace để xác định nguyên nhân còn lại.
 
 ## 6. Cổng sẵn sàng (CP5)
 
