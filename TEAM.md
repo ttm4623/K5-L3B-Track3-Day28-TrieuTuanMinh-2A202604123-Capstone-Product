@@ -1,11 +1,13 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Triệu Tuấn Minh
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): MINH_2A202604123
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+|Triệu Tuấn Minh|202604123|P1|Hợp đồng và kiểm tra ranh giới|
+|Triệu Tuấn Minh|202604123|P2|Đo trọn chuỗi và so sánh|
+|Triệu Tuấn Minh|202604123|P3|Quy lỗi|
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
