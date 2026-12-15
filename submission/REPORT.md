@@ -26,11 +26,11 @@
 
 | | Bản v0 | Bản cuối |
 |---|---|---|
-| pass@1 | 0.4667 | _(điền)_ |
-| pass^3 [CI 95%] | 0.4500 [0.3071, 0.6017] | _(điền)_ |
-| pass^3 ca đúng / thiếu / độc | 0.4000 / 1.0000 / 0.2000 | _(điền)_ |
-| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | 10.6149 | _(điền)_ |
-| Độ trễ p50 / p95 (ms, mô phỏng) | 1190 / 2417 | _(điền)_ |
+| pass@1 | 0.4667 | 0.9083 |
+| pass^3 [CI 95%] | 0.4500 [0.3071, 0.6017] | 0.8750 [0.7389, 0.9454] |
+| pass^3 ca đúng / thiếu / độc | 0.4000 / 1.0000 / 0.2000 | 0.8333 / 1.0000 / 1.0000 |
+| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | 10.6149 | 6.9404 |
+| Độ trễ p50 / p95 (ms, mô phỏng) | 1190 / 2417 | 1938 / 2465 |
 
 - So với dự đoán 1, pass^3 là 45%, thấp hơn khoảng 5–15 điểm phần trăm; chỉ 18/40 ca đạt ở cả 3 seed, cho thấy lỗi tích lũy khi nối chuỗi.
 
@@ -38,11 +38,11 @@
 
 | Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
 |---|---|---|---|
-| SENSE | 42 | 0 | _(điền)_ |
-| CONTRACT | 3 | 3 | _(điền)_ |
-| KNOW | 9 | 15 | _(điền)_ |
-| DECIDE | 10 | 11 | _(điền)_ |
-| ACT | 0 | 11 | _(điền)_ |
+| SENSE | 42 | 0 | 0 |
+| CONTRACT | 3 | 3 | 0 |
+| KNOW | 9 | 15 | 6 |
+| DECIDE | 10 | 11 | 5 |
+| ACT | 0 | 11 | 0 |
 
 - `first_fix` của bản v0 = `SENSE`. Đã sửa trước vì tỷ lệ count/chi phí là 42/1, cao nhất.
 - ACT tăng từ 0 lên 11 lỗi sau khi sửa SENSE; các lỗi giọng nói trước đó chặn luồng trước khi tới tầng ghi phiếu.
@@ -55,11 +55,12 @@
 | B4 | `product/act.py` | ACT | chưa commit | 3 |
 | B3 | `product/knowledge.py` | KNOW | chưa commit | 2 |
 | B2 | `product/decide.py` | DECIDE | chưa commit | 3 |
+| B5 | `product/receipt.py` | CONTRACT | chưa commit | 1 |
 
-- Sau B2, lỗi theo nhãn: SENSE 0, CONTRACT 3, KNOW 6, DECIDE 5, ACT 0; `first_fix` kế tiếp = CONTRACT.
-- Bảng 2×2 cộng dồn (`results/cp4_compare.json`): fixed = 16, broken = 0, McNemar p = 0.000030517578125
+- Sau B5, lỗi theo nhãn: SENSE 0, CONTRACT 0, KNOW 6, DECIDE 5, ACT 0; `first_fix` kế tiếp = KNOW.
+- Bảng 2×2 cộng dồn (`results/cp4_compare.json`): fixed = 17, broken = 0, McNemar p = 0.0000152587890625
 - Ca bị thoái lui (nếu có) và lý do: không có.
-- Lỗi DECIDE còn lại sau B2: 5 lượt; cần đọc trace để xác định nguyên nhân còn lại.
+- Còn 6 lượt KNOW và 5 lượt DECIDE; xem trace để ghi rõ nguyên nhân/giới hạn còn lại.
 
 ## 6. Cổng sẵn sàng (CP5)
 
