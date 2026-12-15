@@ -1,8 +1,8 @@
 # Báo cáo nhóm · Day 28 Track 3 · C-M3
 
-- **Tên nhóm / mã nhóm:** _(điền)_
-- **Lớp (L3/L4):** _(điền)_
-- **Manifest (8 ký tự đầu của sha256):** _(điền)_
+- **Tên nhóm / mã nhóm:** _MINH_2A202604123_
+- **Lớp (L3/L4):** _L3_
+- **Manifest (8 ký tự đầu của sha256):** _672303d9_
 
 ## 1. Dự đoán
 
