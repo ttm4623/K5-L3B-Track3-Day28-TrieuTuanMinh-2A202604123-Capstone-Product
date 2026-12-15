@@ -38,24 +38,24 @@
 
 | Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
 |---|---|---|---|
-| SENSE | 42 | _(điền)_ | _(điền)_ |
-| CONTRACT | 3 | _(điền)_ | _(điền)_ |
-| KNOW | 9 | _(điền)_ | _(điền)_ |
-| DECIDE | 10 | _(điền)_ | _(điền)_ |
-| ACT | 0 | _(điền)_ | _(điền)_ |
+| SENSE | 42 | 0 | _(điền)_ |
+| CONTRACT | 3 | 3 | _(điền)_ |
+| KNOW | 9 | 15 | _(điền)_ |
+| DECIDE | 10 | 11 | _(điền)_ |
+| ACT | 0 | 11 | _(điền)_ |
 
-- `first_fix` của bản v0 = `SENSE`. Dự kiến theo ở CP4 vì tỷ lệ count/chi phí là 42/1, cao nhất.
-- Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: chưa xác định; cần đối chiếu trace sau lần sửa đầu ở CP4.
+- `first_fix` của bản v0 = `SENSE`. Đã sửa trước vì tỷ lệ count/chi phí là 42/1, cao nhất.
+- ACT tăng từ 0 lên 11 lỗi sau khi sửa SENSE; các lỗi giọng nói trước đó chặn luồng trước khi tới tầng ghi phiếu.
 
 ## 5. Sửa lỗi và so có cặp (CP4)
 
 | Lỗi | Phần | Nhãn | Commit | Ca cứu được (pass^3) |
 |---|---|---|---|---|
-| B? | _(điền)_ | _(điền)_ | _(điền)_ | _(điền)_ |
+| B1 | `product/voice.py` | SENSE | chưa commit | 8 |
 
-- Bảng 2×2 (`results/cp4_compare.json`): fixed = _(điền)_, broken = _(điền)_, McNemar p = _(điền)_
-- Ca bị thoái lui (nếu có) và lý do: _(điền)_
-- Lỗi DECIDE còn lại: bao nhiêu lượt, xử lý thế nào: _(điền)_
+- Bảng 2×2 (`results/cp4_compare.json`): fixed = 8, broken = 0, McNemar p = 0.0078125
+- Ca bị thoái lui (nếu có) và lý do: không có.
+- Lỗi DECIDE còn lại sau B1: 11 lượt; xử lý ở B2 (bắt buộc chờ duyệt trên ngưỡng).
 
 ## 6. Cổng sẵn sàng (CP5)
 
