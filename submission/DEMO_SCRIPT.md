@@ -38,5 +38,5 @@ python -X utf8 -c "import json;d=json.load(open('results/cp2_chain.json',encodin
 
 ## Video dự phòng
 
-<!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). -->
+https://drive.google.com/file/d/12Uxne90Qn8hyayyi1ZKqXRwBBnVAcXdQ/view?usp=drive_link
 CHƯA CÓ LINK: quay màn hình nhịp 2 (C-006) và nhịp 3 (C-027) bằng các lệnh ở trên (≤ 6 phút), tải lên Drive/YouTube ở chế độ không công khai rồi dán URL vào dòng này.
